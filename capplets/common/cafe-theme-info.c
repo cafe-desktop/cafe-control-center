@@ -1393,9 +1393,12 @@ gchar* ctk_theme_info_missing_engine(const gchar* ctk_theme, gboolean name_only)
 			 * some links
 			 * http://forums.linuxmint.com/viewtopic.php?f=190&t=85015
 			 */
-			gchar* full = g_module_build_path(CTK_ENGINE_DIR, l->data);
+			gchar* lib_name = g_strconcat(g_str_has_prefix(l->data, "lib") ? "" : "lib", l->data, "." G_MODULE_SUFFIX, NULL);
+			gchar* full = g_build_filename(CTK_ENGINE_DIR, lib_name, NULL);
 
 			gboolean found = g_file_test(full, G_FILE_TEST_EXISTS);
+
+			g_free(lib_name);
 
 			if (!found)
 			{

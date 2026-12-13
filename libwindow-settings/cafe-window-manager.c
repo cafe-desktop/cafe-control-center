@@ -46,8 +46,8 @@ cafe_window_manager_new (CafeDesktopItem *it)
 
         settings_lib = cafe_desktop_item_get_string (it, "X-CAFE-WMSettingsModule");
 
-        module_name = g_module_build_path (CAFE_WINDOW_MANAGER_MODULE_PATH,
-                                           settings_lib);
+        module_name = g_build_filename (CAFE_WINDOW_MANAGER_MODULE_PATH,
+                                        settings_lib, NULL);
 
         module = g_module_open (module_name, G_MODULE_BIND_LAZY);
         if (module == NULL) {
