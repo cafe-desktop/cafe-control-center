@@ -298,7 +298,13 @@ update_timezone (TimezoneMap *map)
     current_location = timezone_map_get_location (TIMEZONEMAP (map));
     city_country = translated_city_name (current_location);
 
-    timezone = g_time_zone_new (current_location->zone);
+    timezone = g_time_zone_new_identifier (current_location->zone);
+    if (timezone == NULL)
+    {
+        g_warning ("Timezone '%s' is invalid, using UTC as fallback",
+                   current_location->zone);
+        timezone = g_time_zone_new_utc ();
+    }
     current_date = g_date_time_new_now_local ();
     date = g_date_time_to_timezone (current_date, timezone);
 
