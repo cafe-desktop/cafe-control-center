@@ -32,9 +32,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: cafe-control-center 2.0.0\n"
+"Project-Id-Version: cafe-control-center 2.2.0\n"
 "Report-Msgid-Bugs-To: http://www.cafe-desktop.org/\n"
-"POT-Creation-Date: 2026-01-01 17:17+0100\n"
+"POT-Creation-Date: 2026-12-14 12:24+0100\n"
 "PO-Revision-Date: 2020-02-15 13:20+0000\n"
 "Last-Translator: Dominik Adrian Grzywak, 2020\n"
 "Language-Team: Polish (https://www.transifex.com/cafe/teams/13566/pl/)\n"
@@ -202,7 +202,7 @@ msgstr "O mnie"
 #: capplets/mouse/cafe-mouse-properties.ui:140
 #: capplets/windows/window-properties.ui:84
 #: capplets/time-admin/src/time-admin.ui:386
-#: capplets/time-admin/src/time-zone.c:473
+#: capplets/time-admin/src/time-zone.c:479
 msgid "_Close"
 msgstr "_Zamknij"
 
@@ -1396,7 +1396,7 @@ msgstr "_Pomiń"
 msgid "Overwrite _All"
 msgstr "_Nadpisz wszystko"
 
-#: capplets/common/cafe-theme-info.c:1580
+#: capplets/common/cafe-theme-info.c:1583
 #, c-format
 msgid ""
 "This theme will not look as intended because the required CTK+ theme '%s' is "
@@ -1405,7 +1405,7 @@ msgstr ""
 "Ten motyw nie wygląda tak jak zamierzono, ponieważ wymagany motyw CTK+ "
 "\"%s\" nie jest zainstalowany."
 
-#: capplets/common/cafe-theme-info.c:1590
+#: capplets/common/cafe-theme-info.c:1593
 #, c-format
 msgid ""
 "This theme will not look as intended because the required window manager "
@@ -1414,7 +1414,7 @@ msgstr ""
 "Ten motyw nie wygląda tak jak zamierzono, ponieważ wymagany motyw menedżera "
 "okien \"%s\" nie jest zainstalowany."
 
-#: capplets/common/cafe-theme-info.c:1598
+#: capplets/common/cafe-theme-info.c:1601
 #, c-format
 msgid ""
 "This theme will not look as intended because the required icon theme '%s' is "
@@ -2996,23 +2996,23 @@ msgctxt "timezone loc"
 msgid "%s, %s"
 msgstr "%s - %s"
 
-#: capplets/time-admin/src/time-zone.c:305
+#: capplets/time-admin/src/time-zone.c:311
 msgid "UTC%:::z"
 msgstr "UTC%:::z"
 
-#: capplets/time-admin/src/time-zone.c:310
+#: capplets/time-admin/src/time-zone.c:316
 msgid "%R"
 msgstr "%R"
 
-#: capplets/time-admin/src/time-zone.c:379
+#: capplets/time-admin/src/time-zone.c:385
 msgid "Time Zone"
 msgstr "Strefa czasowa"
 
-#: capplets/time-admin/src/time-zone.c:466
+#: capplets/time-admin/src/time-zone.c:472
 msgid "Time Zone Selection"
 msgstr "Wybór Strefy Czasowej"
 
-#: capplets/time-admin/src/time-zone.c:481
+#: capplets/time-admin/src/time-zone.c:487
 msgid "Con_firm"
 msgstr "_Potwierdź"
 
@@ -5024,53 +5024,3 @@ msgstr "System plików"
 #: libslab/bookmark-agent.c:1165
 msgid "Network Servers"
 msgstr "Serwery sieciowe"
-
-#~ msgid "user-info"
-#~ msgstr "user-info"
-
-#~ msgid "preferences-desktop-accessibility"
-#~ msgstr "preferences-desktop-accessibility"
-
-#~ msgid "preferences-desktop-theme"
-#~ msgstr "preferences-desktop-theme"
-
-#~ msgid "preferences-desktop-default-applications"
-#~ msgstr "preferences-desktop-default-applications"
-
-#~ msgid "preferences-desktop-display"
-#~ msgstr "preferences-desktop-display"
-
-#~ msgid "preferences-desktop-keyboard-shortcuts"
-#~ msgstr "preferences-desktop-keyboard-shortcuts"
-
-#~ msgid "input-keyboard"
-#~ msgstr "input-keyboard"
-
-#~ msgid ""
-#~ "To test your double-click settings, try to double-click on the triangle "
-#~ "and you must see the cafe desktop logo with both rings showing."
-#~ msgstr ""
-#~ "Aby przetestować nowe ustawienia podwójnego kliknięcia spróbuj podwójnie "
-#~ "kliknąć trójkąt i musisz zobaczyć logo cafe desktop z widocznymi obydwoma "
-#~ "pierścieniami."
-
-#~ msgid "input-mouse"
-#~ msgstr "input-mouse"
-
-#~ msgid "network-server"
-#~ msgstr "network-server"
-
-#~ msgid "preferences-system-windows"
-#~ msgstr "preferences-system-windows"
-
-#~ msgid "preferences-system-time"
-#~ msgstr "preferences-system-time"
-
-#~ msgid "preferences-desktop"
-#~ msgstr "preferences-desktop"
-
-#~ msgid "cafe-settings"
-#~ msgstr "cafe-settings"
-
-#~ msgid "preferences-desktop-font"
-#~ msgstr "preferences-desktop-font"

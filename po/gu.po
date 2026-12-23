@@ -10,9 +10,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: cafe-control-center 2.0.0\n"
+"Project-Id-Version: cafe-control-center 2.2.0\n"
 "Report-Msgid-Bugs-To: http://www.cafe-desktop.org/\n"
-"POT-Creation-Date: 2026-01-01 17:17+0100\n"
+"POT-Creation-Date: 2026-12-14 12:24+0100\n"
 "PO-Revision-Date: 2020-02-15 13:20+0000\n"
 "Last-Translator: Stefano Karapetsas <stefano@karapetsas.com>, 2020\n"
 "Language-Team: Gujarati (https://www.transifex.com/cafe/teams/13566/gu/)\n"
@@ -172,7 +172,7 @@ msgstr "મારા વિશે"
 #: capplets/mouse/cafe-mouse-properties.ui:140
 #: capplets/windows/window-properties.ui:84
 #: capplets/time-admin/src/time-admin.ui:386
-#: capplets/time-admin/src/time-zone.c:473
+#: capplets/time-admin/src/time-zone.c:479
 msgid "_Close"
 msgstr "બંધ કરો (_C)"
 
@@ -1346,14 +1346,14 @@ msgstr "છોડી દો (_S)"
 msgid "Overwrite _All"
 msgstr "બધા પર ફરીથી લખો (_A)"
 
-#: capplets/common/cafe-theme-info.c:1580
+#: capplets/common/cafe-theme-info.c:1583
 #, c-format
 msgid ""
 "This theme will not look as intended because the required CTK+ theme '%s' is "
 "not installed."
 msgstr "આ થીમ નિયત રીતે જોવાશે નહિં કારણ કે જરૂરી CTK+ થીમ '%s' સ્થાપિત થયેલ નથી."
 
-#: capplets/common/cafe-theme-info.c:1590
+#: capplets/common/cafe-theme-info.c:1593
 #, c-format
 msgid ""
 "This theme will not look as intended because the required window manager "
@@ -1361,7 +1361,7 @@ msgid ""
 msgstr ""
 "આ થીમ નિયત રીતે જોવાશે નહિં કારણ કે જરૂરી વિન્ડો વ્યવસ્થાપક થીમ '%s' સ્થાપિત થયેલ નથી."
 
-#: capplets/common/cafe-theme-info.c:1598
+#: capplets/common/cafe-theme-info.c:1601
 #, c-format
 msgid ""
 "This theme will not look as intended because the required icon theme '%s' is "
@@ -2902,23 +2902,23 @@ msgctxt "timezone loc"
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: capplets/time-admin/src/time-zone.c:305
+#: capplets/time-admin/src/time-zone.c:311
 msgid "UTC%:::z"
 msgstr ""
 
-#: capplets/time-admin/src/time-zone.c:310
+#: capplets/time-admin/src/time-zone.c:316
 msgid "%R"
 msgstr ""
 
-#: capplets/time-admin/src/time-zone.c:379
+#: capplets/time-admin/src/time-zone.c:385
 msgid "Time Zone"
 msgstr "ટાઈમ ઝોન"
 
-#: capplets/time-admin/src/time-zone.c:466
+#: capplets/time-admin/src/time-zone.c:472
 msgid "Time Zone Selection"
 msgstr ""
 
-#: capplets/time-admin/src/time-zone.c:481
+#: capplets/time-admin/src/time-zone.c:487
 msgid "Con_firm"
 msgstr ""
 

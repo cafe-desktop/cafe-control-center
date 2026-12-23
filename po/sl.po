@@ -18,9 +18,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: cafe-control-center 2.0.0\n"
+"Project-Id-Version: cafe-control-center 2.2.0\n"
 "Report-Msgid-Bugs-To: http://www.cafe-desktop.org/\n"
-"POT-Creation-Date: 2026-01-01 17:17+0100\n"
+"POT-Creation-Date: 2026-12-14 12:24+0100\n"
 "PO-Revision-Date: 2020-02-15 13:20+0000\n"
 "Last-Translator: Helena S <ele@tutamail.com>, 2020\n"
 "Language-Team: Slovenian (https://www.transifex.com/cafe/teams/13566/sl/)\n"
@@ -184,7 +184,7 @@ msgstr "O meni"
 #: capplets/mouse/cafe-mouse-properties.ui:140
 #: capplets/windows/window-properties.ui:84
 #: capplets/time-admin/src/time-admin.ui:386
-#: capplets/time-admin/src/time-zone.c:473
+#: capplets/time-admin/src/time-zone.c:479
 msgid "_Close"
 msgstr "_Zapri"
 
@@ -1367,7 +1367,7 @@ msgstr "Pre_skoči"
 msgid "Overwrite _All"
 msgstr "_Prepiši vse"
 
-#: capplets/common/cafe-theme-info.c:1580
+#: capplets/common/cafe-theme-info.c:1583
 #, c-format
 msgid ""
 "This theme will not look as intended because the required CTK+ theme '%s' is "
@@ -1375,7 +1375,7 @@ msgid ""
 msgstr ""
 "Tema ne bo prikazana pravilno, saj zahtevana CTK+ tema '%s' ni nameščena."
 
-#: capplets/common/cafe-theme-info.c:1590
+#: capplets/common/cafe-theme-info.c:1593
 #, c-format
 msgid ""
 "This theme will not look as intended because the required window manager "
@@ -1384,7 +1384,7 @@ msgstr ""
 "Tema ne bo prikazana pravilno, saj zahtevana tema upravljalnika namizja '%s' "
 "ni nameščena."
 
-#: capplets/common/cafe-theme-info.c:1598
+#: capplets/common/cafe-theme-info.c:1601
 #, c-format
 msgid ""
 "This theme will not look as intended because the required icon theme '%s' is "
@@ -2955,23 +2955,23 @@ msgctxt "timezone loc"
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: capplets/time-admin/src/time-zone.c:305
+#: capplets/time-admin/src/time-zone.c:311
 msgid "UTC%:::z"
 msgstr ""
 
-#: capplets/time-admin/src/time-zone.c:310
+#: capplets/time-admin/src/time-zone.c:316
 msgid "%R"
 msgstr "%R"
 
-#: capplets/time-admin/src/time-zone.c:379
+#: capplets/time-admin/src/time-zone.c:385
 msgid "Time Zone"
 msgstr "Časovni pas"
 
-#: capplets/time-admin/src/time-zone.c:466
+#: capplets/time-admin/src/time-zone.c:472
 msgid "Time Zone Selection"
 msgstr "Izbira časovnega pasu"
 
-#: capplets/time-admin/src/time-zone.c:481
+#: capplets/time-admin/src/time-zone.c:487
 msgid "Con_firm"
 msgstr "Pot_rdi"
 
@@ -4968,10 +4968,3 @@ msgstr "Datotečni sistem"
 #: libslab/bookmark-agent.c:1165
 msgid "Network Servers"
 msgstr "Omrežni strežniki"
-
-#~ msgid ""
-#~ "To test your double-click settings, try to double-click on the triangle "
-#~ "and you must see the cafe desktop logo with both rings showing."
-#~ msgstr ""
-#~ "Za preverjanje nastavitev dvojnega klika, poskusite klikniti na trikotnik "
-#~ "in videti boste logotip namizja cafe s prikazanima obema krogoma."

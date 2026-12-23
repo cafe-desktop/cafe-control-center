@@ -26,9 +26,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: cafe-control-center 2.0.0\n"
+"Project-Id-Version: cafe-control-center 2.2.0\n"
 "Report-Msgid-Bugs-To: http://www.cafe-desktop.org/\n"
-"POT-Creation-Date: 2026-01-01 17:17+0100\n"
+"POT-Creation-Date: 2026-12-14 12:24+0100\n"
 "PO-Revision-Date: 2020-02-15 13:20+0000\n"
 "Last-Translator: 玉堂白鹤 <yjwork@qq.com>, 2020\n"
 "Language-Team: Chinese (China) (https://www.transifex.com/cafe/teams/13566/"
@@ -185,7 +185,7 @@ msgstr "关于我"
 #: capplets/mouse/cafe-mouse-properties.ui:140
 #: capplets/windows/window-properties.ui:84
 #: capplets/time-admin/src/time-admin.ui:386
-#: capplets/time-admin/src/time-zone.c:473
+#: capplets/time-admin/src/time-zone.c:479
 msgid "_Close"
 msgstr "关闭(_C)"
 
@@ -1349,21 +1349,21 @@ msgstr "跳过 (_S)"
 msgid "Overwrite _All"
 msgstr "全部覆盖(_A)"
 
-#: capplets/common/cafe-theme-info.c:1580
+#: capplets/common/cafe-theme-info.c:1583
 #, c-format
 msgid ""
 "This theme will not look as intended because the required CTK+ theme '%s' is "
 "not installed."
 msgstr "此主题的外观将与设计时不同，因为所需的 CTK+ 主题“%s”未安装。"
 
-#: capplets/common/cafe-theme-info.c:1590
+#: capplets/common/cafe-theme-info.c:1593
 #, c-format
 msgid ""
 "This theme will not look as intended because the required window manager "
 "theme '%s' is not installed."
 msgstr "此主题的外观将与设计时不同，因为所需的窗口管理器主题“%s”未安装。"
 
-#: capplets/common/cafe-theme-info.c:1598
+#: capplets/common/cafe-theme-info.c:1601
 #, c-format
 msgid ""
 "This theme will not look as intended because the required icon theme '%s' is "
@@ -2916,23 +2916,23 @@ msgctxt "timezone loc"
 msgid "%s, %s"
 msgstr "%s %s"
 
-#: capplets/time-admin/src/time-zone.c:305
+#: capplets/time-admin/src/time-zone.c:311
 msgid "UTC%:::z"
 msgstr "UTC%:::z"
 
-#: capplets/time-admin/src/time-zone.c:310
+#: capplets/time-admin/src/time-zone.c:316
 msgid "%R"
 msgstr "%R"
 
-#: capplets/time-admin/src/time-zone.c:379
+#: capplets/time-admin/src/time-zone.c:385
 msgid "Time Zone"
 msgstr "时区"
 
-#: capplets/time-admin/src/time-zone.c:466
+#: capplets/time-admin/src/time-zone.c:472
 msgid "Time Zone Selection"
 msgstr "时区选择"
 
-#: capplets/time-admin/src/time-zone.c:481
+#: capplets/time-admin/src/time-zone.c:487
 msgid "Con_firm"
 msgstr "确认"
 
@@ -4935,52 +4935,3 @@ msgstr "文件系统"
 #: libslab/bookmark-agent.c:1165
 msgid "Network Servers"
 msgstr "网络服务器"
-
-#~ msgid "user-info"
-#~ msgstr "user-info"
-
-#~ msgid "preferences-desktop-accessibility"
-#~ msgstr "preferences-desktop-accessibility"
-
-#~ msgid "preferences-desktop-theme"
-#~ msgstr "preferences-desktop-theme"
-
-#~ msgid "preferences-desktop-default-applications"
-#~ msgstr "preferences-desktop-default-applications"
-
-#~ msgid "preferences-desktop-display"
-#~ msgstr "preferences-desktop-display"
-
-#~ msgid "preferences-desktop-keyboard-shortcuts"
-#~ msgstr "preferences-desktop-keyboard-shortcuts"
-
-#~ msgid "input-keyboard"
-#~ msgstr "input-keyboard"
-
-#~ msgid ""
-#~ "To test your double-click settings, try to double-click on the triangle "
-#~ "and you must see the cafe desktop logo with both rings showing."
-#~ msgstr ""
-#~ "要测试您的双击设置，请尝试双击三角形图像，您应该会看见带有两个圆环的 CAFE "
-#~ "徽标。"
-
-#~ msgid "input-mouse"
-#~ msgstr "input-mouse"
-
-#~ msgid "network-server"
-#~ msgstr "network-server"
-
-#~ msgid "preferences-system-windows"
-#~ msgstr "preferences-system-windows"
-
-#~ msgid "preferences-system-time"
-#~ msgstr "preferences-system-time"
-
-#~ msgid "preferences-desktop"
-#~ msgstr "preferences-desktop"
-
-#~ msgid "cafe-settings"
-#~ msgstr "cafe-settings"
-
-#~ msgid "preferences-desktop-font"
-#~ msgstr "preferences-desktop-font"
