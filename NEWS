@@ -1,3 +1,15 @@
+### cafe-control-center 2.2.0
+
+  * help: Use XInclude for legal.xml to fix duplicated strings in .pot file
+  * avoid deprecated GTimeVal
+  * libslab: widen libslab_get_current_time_millis to 64 bits
+  * ci: single stub calling the shared workflow
+  * avoid deprecated g_module_build_path
+  * time-zone: avoid deprecated g_time_zone_new
+  * time-map: Fix typo: hilight -> highlight
+  * update translations
+
+
 ### cafe-control-center 2.1.0
 
   * port from GdkPixbuf to CdkPixbuf
