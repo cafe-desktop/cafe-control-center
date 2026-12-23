@@ -327,7 +327,7 @@ cc_timezone_map_draw (CtkWidget *widget,
                       cairo_t   *cr)
 {
     TimezoneMap *map = TIMEZONEMAP (widget);
-    g_autoptr(CdkPixbuf) orig_hilight = NULL;
+    g_autoptr(CdkPixbuf) orig_highlight = NULL;
     CtkAllocation alloc;
     g_autofree gchar *file = NULL;
     g_autoptr(GError) err = NULL;
@@ -340,7 +340,7 @@ cc_timezone_map_draw (CtkWidget *widget,
     cdk_cairo_set_source_pixbuf (cr, map->background, 0, 0);
     cairo_paint (cr);
 
-    /* paint hilight */
+    /* paint highlight */
     if (ctk_widget_is_sensitive (widget))
     {
         file = g_strdup_printf (TIMPZONEDIR"timezone_%s.png",
@@ -354,20 +354,20 @@ cc_timezone_map_draw (CtkWidget *widget,
                                "%g", map->selected_offset));
     }
 
-    orig_hilight = cdk_pixbuf_new_from_file (file, &err);
+    orig_highlight = cdk_pixbuf_new_from_file (file, &err);
 
-    if (!orig_hilight)
+    if (!orig_highlight)
     {
-        g_warning ("Could not load hilight: %s",
+        g_warning ("Could not load highlight: %s",
                    (err) ? err->message : "Unknown Error");
     }
     else
     {
-        g_autoptr(CdkPixbuf) hilight = NULL;
+        g_autoptr(CdkPixbuf) highlight = NULL;
 
-        hilight = cdk_pixbuf_scale_simple (orig_hilight, alloc.width,
+        highlight = cdk_pixbuf_scale_simple (orig_highlight, alloc.width,
                                            alloc.height, CDK_INTERP_BILINEAR);
-        cdk_cairo_set_source_pixbuf (cr, hilight, 0, 0);
+        cdk_cairo_set_source_pixbuf (cr, highlight, 0, 0);
 
         cairo_paint (cr);
     }
